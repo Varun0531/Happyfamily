@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Happy Family</title>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;500;700&display=swap" rel="stylesheet">
+
+<style>
+*{
+  margin:0;
+  padding:0;
+  box-sizing:border-box;
+  font-family:'Poppins',sans-serif;
+}
+
+body{
+  min-height:100vh;
+  background:
+    linear-gradient(rgba(0,0,0,0.65), rgba(0,0,0,0.65)),
+    url("images/family2.jpeg") center/cover no-repeat fixed;
+  color:#fff;
+}
+
+header{
+  text-align:center;
+  padding:50px 20px;
+}
+
+header h1{
+  font-size:3rem;
+}
+
+header p{
+  margin-top:10px;
+  opacity:0.9;
+}
+
+.family-section{
+  padding:40px 20px 70px;
+}
+
+.family-grid{
+  max-width:1100px;
+  margin:auto;
+  display:grid;
+  grid-template-columns:repeat(auto-fit,minmax(220px,1fr));
+  gap:30px;
+}
+
+.card{
+  background:rgba(255,255,255,0.15);
+  backdrop-filter:blur(10px);
+  border-radius:22px;
+  padding:25px;
+  text-align:center;
+  transition:0.4s;
+}
+
+.card:hover{
+  transform:translateY(-10px);
+  box-shadow:0 20px 40px rgba(0,0,0,0.5);
+}
+
+.card img{
+  width:130px;
+  height:130px;
+  border-radius:50%;
+  object-fit:cover;
+  border:4px solid #ffd369;
+  margin-bottom:15px;
+}
+
+.card h3{
+  margin-bottom:8px;
+}
+
+.card p{
+  font-size:0.95rem;
+  line-height:1.6;
+  opacity:0.9;
+}
+
+footer{
+  text-align:center;
+  padding:20px;
+  font-size:0.9rem;
+  opacity:0.85;
+}
+</style>
+</head>
+
+<body>
+
+<header>
+  <h1>Happy Family 💕</h1>
+  <p>A bond built with love, trust, and togetherness</p>
+</header>
+
+<section class="family-section">
+  <div class="family-grid">
+
+    <div class="card">
+      <img src="images/dananjaya.jpeg">
+      <h3>Dananjaya</h3>
+      <p>A caring protector and guiding force, leading the family with responsibility and love.</p>
+    </div>
+
+    <div class="card">
+      <img src="images/shwetha.jpeg">
+      <h3>Shwetha</h3>
+      <p>The soul of the family, spreading warmth, kindness, and harmony every day.</p>
+    </div>
+
+    <div class="card">
+      <img src="images/jeevan.jpeg">
+      <h3>Jeevan</h3>
+      <p>Curious, confident, and growing with values that shape a bright future.</p>
+    </div>
+
+    <div class="card">
+      <img src="images/tejavi.jpeg">
+      <h3>Tejavi</h3>
+      <p>A little bundle of joy, filling the home with smiles, laughter, and love.</p>
+    </div>
+
+  </div>
+</section>
+
+<footer>
+  © 2026 Happy Family • Made with ❤️ and togetherness
+</footer>
+
+</body>
+</html>
